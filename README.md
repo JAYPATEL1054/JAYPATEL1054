@@ -2,7 +2,7 @@
 
 ### AI/ML Engineer | Data Science | Automation | Python | Data Analysis | Data Engineer
 
-I’m a **B.Tech Information Technology graduate** focused on building intelligent solutions using **Python, Machine Learning, Data Science, Automation, and Data Engineering**.
+I’m a **B.E Information Technology graduate** focused on building intelligent solutions using **Python, Machine Learning, Data Science, Automation, and Data Engineering**.
 
 I enjoy working with data, developing machine learning models, automating workflows, and building AI-powered applications that solve practical problems.
 
