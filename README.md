@@ -1,217 +1,198 @@
 # 👋 Hi, I'm Jay Patel
 
-### AI/ML Engineer | Data Science | Automation | Python | Data Analysis | Data Engineer
+### AI/ML Engineer | Generative AI | RAG | Python | AI Automation
 
-I’m a **B.E Information Technology graduate** focused on building intelligent solutions using **Python, Machine Learning, Data Science, Automation, and Data Engineering**.
+I'm a B.E. Information Technology graduate with practical experience in Machine Learning, Generative AI, Retrieval-Augmented Generation (RAG), NLP, and Python Automation.
 
-I enjoy working with data, developing machine learning models, automating workflows, and building AI-powered applications that solve practical problems.
+I enjoy building intelligent applications, developing machine learning models, and solving real-world problems using AI and data.
 
 ---
 
 ## 🚀 About Me
 
-* 🤖 Focused on **Artificial Intelligence & Machine Learning**
-* 📊 Interested in **Data Science, Data Analysis & Data Engineering**
-* 🐍 Strong focus on **Python**
-* ⚙️ Experienced with **AI Automation & Python**
-* 🧠 Worked with supervised ML, recommendation systems, NLP, and forecasting
-* 📈 Experienced in **EDA, data preprocessing, feature engineering & model evaluation**
-* 💻 Interested in building practical **AI-powered applications**
-* 🔧 Tools I use: **Git, GitHub, VS Code, Jupyter Notebook & Google Colab**
+- 🎓 B.E. Information Technology graduate with an 8.49/10 CGPA
+- 🤖 Focused on Artificial Intelligence and Machine Learning
+- ✨ Building Generative AI and RAG applications
+- 🐍 Experienced in Python automation and data processing
+- 🧠 Worked with NLP, Transformers, and supervised machine learning
+- 🔍 Experienced in hybrid search, retrieval evaluation, and embeddings
+- ⚙️ Building and deploying AI applications using FastAPI and Docker
+- 💼 Open to AI Engineer, ML Engineer, GenAI, and Python Developer opportunities
 
 ---
 
 ## 🛠️ Technical Skills
 
-### 👨‍💻 Programming & Data
-
-`Python` `SQL` `Pandas` `NumPy` `Data Cleaning` `EDA` `Data Analysis` `Data Visualization` `Statistics`
+### 👨‍💻 Programming
+`Python` `SQL`
 
 ### 🤖 Machine Learning
+`Scikit-learn` `Regression` `Classification` `Linear Regression`
+`Random Forest` `SVM` `KNN` `Feature Engineering` `Model Evaluation`
 
-`Supervised Learning` `Unsupervised Learning` `Regression` `Classification` `Clustering` `Decision Trees` `Random Forest` `SVM` `KNN` `XGBoost` `Feature Engineering` `Model Evaluation` `Hyperparameter Tuning` `Cross-Validation` `Scikit-learn`
+### 🧠 Deep Learning & NLP
+`PyTorch` `Hugging Face Transformers` `DistilBERT`
+`Word2Vec` `Tokenization` `Text Classification` `TF-IDF`
 
-### 🧠 Deep Learning
+### ✨ Generative AI & LLMs
+`Generative AI` `LLM Applications` `RAG` `Embeddings`
+`Sentence-Transformers` `ChromaDB` `BM25`
+`Hybrid Search` `Weighted Rank Fusion` `Retrieval Evaluation`
+`Prompt Engineering` `LangChain Text Splitters` `Groq API`
 
-`Neural Networks` `ANN` `CNN` `RNN` `LSTM` `Transfer Learning` `PyTorch` `TensorFlow` `Keras`
+### 📊 Data Science
+`Pandas` `NumPy` `EDA` `Data Preprocessing`
+`Data Cleaning` `Matplotlib` `Data Analysis`
 
-### ✨ Generative AI & LLM
-
-`Generative AI` `LLMs` `Prompt Engineering` `Transformers` `Embeddings` `Hugging Face` `RAG` `Vector Databases` `LangChain` `LlamaIndex` `AI Agents` `Fine-Tuning`
-
-### 🗣️ NLP
-
-`NLP` `Word2Vec` `TF-IDF` `Text Classification` `Text Embeddings` `Tokenization` `Sentiment Analysis`
-
-### 👁️ Computer Vision
-
-`OpenCV` `Image Processing` `Object Detection` `YOLO` `OCR`
-
-### 🗄️ Data Engineering
-
-`ETL/ELT` `Data Pipelines` `Data Processing` `REST APIs` `Web Scraping` `PostgreSQL` `MySQL` `MongoDB` `Apache Spark`
-
-### ⚙️ MLOps & Deployment
-
-`Git` `GitHub` `Docker` `FastAPI` `Flask` `Streamlit` `MLflow` `REST APIs` `CI/CD` `Model Deployment`
+### ⚙️ Backend & Deployment
+`FastAPI` `REST APIs` `Docker` `Streamlit` `Gradio`
 
 ### 🔄 Automation
+`Python Automation` `Data Extraction` `Workflow Automation`
+`Data Processing` `Automated Reporting`
 
-`Python Automation` `N8N` `Workflow Automation` `API Automation` `Data Automation`
+### 🌐 Web Development
+`React` `Node.js`
 
-### 🌐 Development
-
-`React` `Node.js` `JavaScript` `HTML` `CSS`
-
-### ☁️ Cloud & Tools
-
-`AWS` `Microsoft Azure` `Google Cloud` `VS Code` `Jupyter Notebook` `Google Colab`
-
+### 🔧 Development Tools
+`Git` `GitHub` `VS Code` `Jupyter Notebook` `Google Colab`
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🤖 Placement Portal – AI-Powered Career Management System
+### 📚 DocuMind — RAG Assistant for Indian Annual Reports
 
-An AI-powered placement and career management platform integrating:
+A Retrieval-Augmented Generation system designed to retrieve,
+analyze, and answer questions about Indian companies' annual reports.
 
-* Placement workflow
-* AI chatbot
-* Resume builder
-* Resume analyzer
-* Python automation
-* Machine learning techniques
+**Key Highlights:**
 
-The system was designed to support resume screening, placement preparation, and personalized user assistance.
+- Processed 1,776 pages across five listed Indian companies.
+- Indexed 17,888 document chunks using ChromaDB.
+- Implemented hybrid retrieval using BM25 and vector search
+  with weighted rank fusion.
+- Achieved 94.3% fact retrieval and 78.6% expected-page
+  retrieval on a 70-question benchmark.
+- Implemented company-specific retrieval and page-level citations.
+- Validated financial figures against source documents before
+  performing financial calculations.
+- Developed and served the application using FastAPI, React,
+  Groq, and Docker.
 
----
-
-### 🎬 Personalized Movie Recommendation System
-
-A recommendation system built using the **MovieLens dataset**.
-
-**Key work:**
-
-* Collaborative filtering using **SVD & NMF**
-* Content-based filtering using **TF-IDF**
-* Hybrid recommendation approach
-* Exploratory Data Analysis
-* Model evaluation using **RMSE, MAE & Precision@K**
-* Streamlit deployment for real-time recommendations
+**Tech Stack:**  
+`Python` `RAG` `ChromaDB` `BGE Embeddings` `BM25`
+`FastAPI` `React` `Groq API` `Docker`
 
 ---
 
-### 🚗 Old Car Price Prediction
+### 🎫 SupportSense — AI-Powered Customer Support Ticket Classifier & Auto-Router
 
-A supervised machine learning project for predicting used-car prices.
+An NLP-based system for automatically classifying customer
+support tickets by department and urgency.
 
-**Algorithms:**
+**Key Highlights:**
 
-* Linear Regression
-* SVM
-* KNN
-* Decision Tree
-* Random Forest
+- Fine-tuned DistilBERT using PyTorch and Hugging Face.
+- Identified and corrected a label-noise bug that caused
+  majority-class collapse.
+- Improved classification accuracy from 40% to 99.8%.
+- Evaluated generalization using a keyword-free test dataset.
+- Improved keyword-free test accuracy from 42% to 98%
+  through data augmentation.
+- Benchmarked against TF-IDF and Logistic Regression.
+- Deployed an interactive Gradio demo.
 
-**Tools:**
-`Python` `Pandas` `Scikit-learn` `Matplotlib` `Seaborn`
-
-Performed data cleaning, exploratory data analysis, model training, and evaluation, with **Random Forest producing the best results**.
-
----
-
-### 🧠 AI-Powered Task Management System
-
-An AI-based task management system using NLP and machine learning.
-
-**Key technologies:**
-
-* Word2Vec
-* SVM
-* Random Forest
-* NLP
-* Python
-
-The system performs task classification and prioritization using machine learning techniques.
+**Tech Stack:**  
+`Python` `PyTorch` `DistilBERT` `Hugging Face`
+`NLP` `Scikit-learn` `Gradio`
 
 ---
 
-### ⚡ AI Energy Forecasting System
+### ⚡ EnergyAI — AI-Powered Energy Forecasting System
 
-An AI-based energy forecasting system developed using Python and supervised machine learning.
+A machine learning application for forecasting energy
+consumption and providing energy-saving insights.
 
-**Key work:**
+**Key Highlights:**
 
-* Data preprocessing
-* Exploratory Data Analysis
-* Feature engineering
-* Machine learning
-* Model evaluation
-* Energy prediction
+- Performed data preprocessing and exploratory data analysis.
+- Applied feature engineering and supervised learning.
+- Trained and evaluated Linear Regression, KNN, and
+  Random Forest models.
+- Integrated energy forecasts into a React and Node.js dashboard.
+- Visualized predictions and energy-saving insights.
 
-Predictions were integrated into a **React + Node.js dashboard** with visualizations and energy-saving insights.
+**Tech Stack:**  
+`Python` `Pandas` `NumPy` `Scikit-learn`
+`React` `Node.js` `Machine Learning`
 
 ---
 
-## 💼 Experience
-
-### Data Science & Machine Learning Intern
-
-**Infotact Solution**
-
-**May 2025 – July 2025 | Bengaluru (Remote)**
-
-Worked on data science and machine learning applications using Python and related tools.
+## 💼 Work Experience
 
 ### AI Automation & Python Intern
 
-**Source Code Lab**
+**Source Code Lab**  
+July 2025 – January 2026 | Ahmedabad, Gujarat
 
-**May 2025 – July 2025 | Ahmedabad**
+- Developed Python automation scripts for data extraction,
+  cleaning, and analysis.
+- Designed automated data-processing and reporting workflows.
+- Generated actionable insights from processed data.
+- Improved operational efficiency and reporting accuracy.
 
-Worked on:
+### Data Science & Machine Learning Intern
 
-* Python automation
-* Data extraction
-* Data cleaning
-* Data analysis
-* Automated data-processing workflows
-* Automated reporting
-* Actionable insights generation
+**Infotact Solution**  
+May 2025 – July 2025 | Bengaluru (Remote)
+
+- Developed an AI-powered task management system using
+  Word2Vec, SVM, and Random Forest for task classification
+  and prioritization.
+- Built a hybrid movie recommendation system using
+  the MovieLens dataset.
+- Combined SVD collaborative filtering with content-based
+  recommendation techniques.
+- Evaluated recommendations using RMSE, MAE, and Precision@K.
 
 ---
 
 ## 🎓 Education
 
-### Bachelor’s in Information Technology
+**Bachelor of Engineering in Information Technology**  
+LDRP Institute of Technology and Research  
+August 2022 – May 2026 | Gandhinagar, Gujarat
 
-**LDRP Institute of Technology and Research**
-
-**August 2022 – May 2026**
-Gandhinagar, Gujarat
+**CGPA:** 8.49/10
 
 ---
 
-## 📊 What I'm Interested In
+## 📜 Certifications
 
-**Artificial Intelligence**
-**Machine Learning**
-**Data Science**
-**Data Analysis**
-**Data Engineering**
-**Python Automation**
-**Recommendation Systems**
-**AI-Powered Applications**
+- Microsoft Certified: SQL AI Developer Associate (DP-800)
+
+---
+
+## 🎯 Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Generative AI & Large Language Models
+- Retrieval-Augmented Generation (RAG)
+- Natural Language Processing
+- AI Agents & Automation
+- AI Application Development
+- Machine Learning Deployment
 
 ---
 
 ## 📫 Connect With Me
 
-* 💼 LinkedIn: [Jay Patel](https://www.linkedin.com/in/jaypatel1054)
-* 🐙 GitHub: [JAYPATEL1054](https://github.com/JAYPATEL1054)
-* 📧 Email: [1054jaypatel@gmail.com](mailto:1054jaypatel@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/jaypatel1054)
+- 🐙 [GitHub](https://github.com/JAYPATEL1054)
+- 📧 [Email](mailto:1054jaypatel@gmail.com)
 
 ---
 
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories and projects.*
+⭐ Thanks for visiting my profile! Feel free to explore my
+repositories and connect with me.
